@@ -1,0 +1,44 @@
+[
+  {
+    "id": "greeting",
+    "keywords": ["hello", "hi", "hey", "good morning", "good afternoon", "good evening"],
+    "examples": ["hello", "hi there", "hey chatbot"],
+    "response": "Hi there! I'm your website AI assistant. Ask me about features, pricing, integration, or commercial usage patterns."
+  },
+  {
+    "id": "features",
+    "keywords": ["feature", "features", "capability", "functionality", "what can you do"],
+    "examples": ["what features do you have", "tell me about capabilities"],
+    "response": "This chatbot supports instant retrieval responses for common commercial queries, seamless website integration, and generative fallback when needed to keep conversations natural and helpful."
+  },
+  {
+    "id": "pricing",
+    "keywords": ["price", "pricing", "cost", "payment"],
+    "examples": ["how much does it cost", "pricing plan"],
+    "response": "Pricing depends on your deployment and traffic volume. For a commercial website, you can start with a lower tier for retrieval-based answers and scale to generative access as your usage grows."
+  },
+  {
+    "id": "integration",
+    "keywords": ["integrate", "integration", "embed", "website", "webpage"],
+    "examples": ["how to add chatbot to website", "embed chat widget"],
+    "response": "You can integrate the chatbot by adding the widget markup to your website and connecting to the backend API. This demo uses a lightweight HTML/CSS/JavaScript front end and an Express API for chat handling."
+  },
+  {
+    "id": "training",
+    "keywords": ["train", "training", "patterns", "predefined"],
+    "examples": ["train the chatbot", "predefined input patterns"],
+    "response": "The assistant is trained with predefined intent patterns and keyword matching so it can answer commercial questions instantly. You can extend it by adding more indexed patterns and product-specific responses."
+  },
+  {
+    "id": "commercial",
+    "keywords": ["commercial", "business", "enterprise", "sale", "use"],
+    "examples": ["commercial use", "business website"],
+    "response": "This chatbot is designed for commercial use, with business-focused responses, customer help, and product engagement patterns that suit a website interface."
+  },
+  {
+    "id": "support",
+    "keywords": ["support", "help", "assist", "customer service"],
+    "examples": ["I need help", "support options"],
+    "response": "If you need support, ask for product assistance, integration help, or data setup. I'm here to answer questions clearly and direct users to next steps."
+  }
+]
